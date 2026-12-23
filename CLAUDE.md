@@ -54,4 +54,5 @@
 - POSTGRES_URL이 없다고 나오면 Vercel의 Storage에서 Supabase가 이 프로젝트에 연결됐는지 보라고 한 줄로 알려 준다.
 
 ## 내 주소
-- 아직 모른다. 첫 배포 뒤 GitHub에 표시되는 Vercel 배포 정보에서 vercel.app 주소를 찾아 여기에 적는다. 찾지 못하면 한 번만 물어본다.
+- 아직 모른다. 이 저장소의 homepage(GitHub 저장소 첫 화면 About에 있는 웹사이트)에 Vercel이 적어 둔 vercel.app 주소를 찾아 여기에 적는다. 없으면 Vercel 배포 정보에서 찾고, 그래도 없으면 한 번만 물어본다.
+- 저장소 이름에 .vercel.app을 붙여 짐작하지 않는다. 다른 사람의 주소일 수 있다.
